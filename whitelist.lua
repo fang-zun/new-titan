@@ -1,5 +1,4 @@
 return true, {
-    "FyH%bz&+F9T!YQZk*",
     "Gx#thxAl)^JiH1g=",
     "j#&zwz~$7vL+]",
     "mHdFHYalzucEHNR>",
